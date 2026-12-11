@@ -1,0 +1,39 @@
+{
+  "receiver": "aiops-webhook",
+  "status": "firing",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "OrdersHighErrorRate",
+        "instance": "orders-2:8000",
+        "severity": "page"
+      },
+      "annotations": {
+        "description": "orders-2:8000 has exceeded the 20% error-rate threshold",
+        "summary": "High order service error rate"
+      },
+      "startsAt": "2026-12-11T18:17:16.357Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://c4ed44dc463e:9090/graph?g0.expr=%28%28sum+by+%28instance%29+%28rate%28http_requests_total%7Bendpoint%3D%22%2Fapi%2Forders%22%2Cjob%3D%22orders%22%2Cstatus%3D~%225..%22%7D%5B1m%5D%29%29+or+sum+by+%28instance%29+%28rate%28http_requests_total%7Bendpoint%3D%22%2Fapi%2Forders%22%2Cjob%3D%22orders%22%7D%5B1m%5D%29%29+%2A+0%29+%2F+sum+by+%28instance%29+%28rate%28http_requests_total%7Bendpoint%3D%22%2Fapi%2Forders%22%2Cjob%3D%22orders%22%7D%5B1m%5D%29%29%29+%3E+0.2&g0.tab=1",
+      "fingerprint": "d98d77ba76650e94"
+    }
+  ],
+  "groupLabels": {
+    "alertname": "OrdersHighErrorRate",
+    "instance": "orders-2:8000"
+  },
+  "commonLabels": {
+    "alertname": "OrdersHighErrorRate",
+    "instance": "orders-2:8000",
+    "severity": "page"
+  },
+  "commonAnnotations": {
+    "description": "orders-2:8000 has exceeded the 20% error-rate threshold",
+    "summary": "High order service error rate"
+  },
+  "externalURL": "http://de8ffe52ed8f:9093",
+  "version": "4",
+  "groupKey": "{}:{alertname=\"OrdersHighErrorRate\", instance=\"orders-2:8000\"}",
+  "truncatedAlerts": 0
+}

@@ -1,0 +1,48 @@
+{
+  "version": "4",
+  "groupKey": "{}:{alertname=\"OrdersHighErrorRate\"}",
+  "truncatedAlerts": 0,
+  "status": "firing",
+  "receiver": "aiops-webhook",
+  "groupLabels": {
+    "alertname": "OrdersHighErrorRate"
+  },
+  "commonLabels": {
+    "alertname": "OrdersHighErrorRate",
+    "severity": "page"
+  },
+  "commonAnnotations": {},
+  "externalURL": "http://alertmanager:9093",
+  "alerts": [
+    {
+      "status": "firing",
+      "labels": {
+        "alertname": "OrdersHighErrorRate",
+        "instance": "orders-2:8000",
+        "severity": "page",
+        "job": "orders"
+      },
+      "annotations": {
+        "summary": "High order service error rate"
+      },
+      "startsAt": "2026-12-11T18:00:00Z",
+      "endsAt": "0001-01-01T00:00:00Z",
+      "generatorURL": "http://prometheus:9090",
+      "fingerprint": "fixture-orders-2"
+    },
+    {
+      "status": "resolved",
+      "labels": {
+        "alertname": "OrdersHighErrorRate",
+        "instance": "orders-3:8000",
+        "severity": "page",
+        "job": "orders"
+      },
+      "annotations": {},
+      "startsAt": "2026-12-11T17:55:00Z",
+      "endsAt": "2026-12-11T17:56:00Z",
+      "generatorURL": "http://prometheus:9090",
+      "fingerprint": "fixture-orders-3"
+    }
+  ]
+}

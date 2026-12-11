@@ -1,0 +1,45 @@
+{
+  "laboratory": "90_Python_Automation_Deep_Dive_II",
+  "author": "Tariq Hussain",
+  "main_tasks_completed": 8,
+  "challenge_stages_completed": 6,
+  "original_validator_passed": 13,
+  "automated_tests_passed": 40,
+  "event_driven_recovery_seconds": 53,
+  "authorized_restarts": 4,
+  "cooldown": {
+    "author": "Tariq Hussain",
+    "cooldown_seconds": 300,
+    "fault_after_restart_seconds": 104.635,
+    "suppression_after_restart_seconds": 155.009,
+    "action": "suppressed",
+    "additional_restarts": 0,
+    "acceptance": "PASS"
+  },
+  "final_metrics": [
+    {
+      "service": "orders-1",
+      "up": 1.0,
+      "rps": 3.9273,
+      "error_rate": 0.0,
+      "p95_s": 0.0918
+    },
+    {
+      "service": "orders-2",
+      "up": 1.0,
+      "rps": 3.9455,
+      "error_rate": 0.0,
+      "p95_s": 0.0748
+    },
+    {
+      "service": "orders-3",
+      "up": 1.0,
+      "rps": 3.9455,
+      "error_rate": 0.0,
+      "p95_s": 0.0857
+    }
+  ],
+  "portfolio_graphics": 30,
+  "portfolio_resolution": "1600x900",
+  "acceptance": "PASS"
+}

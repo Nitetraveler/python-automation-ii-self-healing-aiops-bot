@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the AIOps bot every 2 minutes
+
+[Timer]
+OnActiveSec=15s
+OnUnitActiveSec=2min
+AccuracySec=5s
+Unit=aiops-bot.service
+
+[Install]
+WantedBy=timers.target

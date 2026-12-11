@@ -1,0 +1,278 @@
+{
+  "author": "Tariq Hussain",
+  "laboratory": "90_Python_Automation_Deep_Dive_II",
+  "graphic_count": 30,
+  "resolution": "1600x900",
+  "graphics": [
+    {
+      "number": 1,
+      "file": "01-executive-summary.png",
+      "title": "Complete Laboratory Acceptance",
+      "source": "final-laboratory-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 2,
+      "file": "02-environment.png",
+      "title": "Laboratory Engineering Environment",
+      "source": "Environment preparation and requirements-lock.txt",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 3,
+      "file": "03-fleet-architecture.png",
+      "title": "NimbusRetail Fleet Architecture",
+      "source": "challenge/compose.yaml",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 4,
+      "file": "04-configuration-validation.png",
+      "title": "Strict Configuration Validation",
+      "source": "task7-config-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 5,
+      "file": "05-retry-classification.png",
+      "title": "Resilient HTTP Retry Classification",
+      "source": "tests/test_health.py and task7-health-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 6,
+      "file": "06-concurrency-performance.png",
+      "title": "Concurrent Health Check Performance",
+      "source": "Task 3 verified concurrent health-check exercise",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 7,
+      "file": "07-timeout-sensitivity.png",
+      "title": "Timeout Configuration and False Positives",
+      "source": "Task 3 verified timeout sensitivity exercise",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 8,
+      "file": "08-prometheus-analytics.png",
+      "title": "Prometheus Metrics Collection",
+      "source": "Prometheus configuration and final metrics evidence",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 9,
+      "file": "09-request-throughput.png",
+      "title": "Final Application Throughput",
+      "source": "challenge-final-metrics.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 10,
+      "file": "10-p95-response-latency.png",
+      "title": "Final P95 Response Latency",
+      "source": "challenge-final-metrics.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 11,
+      "file": "11-final-error-rates.png",
+      "title": "Final Error-Rate Verification",
+      "source": "challenge-final-metrics.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 12,
+      "file": "12-robust-statistics.png",
+      "title": "Robust Statistical Anomaly Detection",
+      "source": "src/aiops_bot/anomaly.py and tests/test_anomaly.py",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 13,
+      "file": "13-latency-anomaly.png",
+      "title": "Latency Anomaly Detection",
+      "source": "tests/test_anomaly.py and task7-anomaly-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 14,
+      "file": "14-baseline-adaptation.png",
+      "title": "Rolling Baseline Adaptation",
+      "source": "Task 5 optional baseline adaptation exercise",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 15,
+      "file": "15-anomaly-rules.png",
+      "title": "Multi-Signal Anomaly Detection",
+      "source": "src/aiops_bot/anomaly.py",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 16,
+      "file": "16-remediation-guardrails.png",
+      "title": "Safe Automated Remediation",
+      "source": "src/aiops_bot/remediate.py and config.yaml",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 17,
+      "file": "17-dry-run-safety.png",
+      "title": "Dry-Run Safety Verification",
+      "source": "Task 6 dry-run verification",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 18,
+      "file": "18-authorized-restart-history.png",
+      "title": "Authorized Application Restart History",
+      "source": "final-laboratory-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 19,
+      "file": "19-original-test-suite.png",
+      "title": "Original Automated Test Coverage",
+      "source": "task7-final-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 20,
+      "file": "20-mutation-testing.png",
+      "title": "Mutation Testing and Source Restoration",
+      "source": "task7-mutation-summary.json and task7-final-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 21,
+      "file": "21-integrated-pipeline.png",
+      "title": "Integrated Self-Healing Pipeline",
+      "source": "src/aiops_bot/pipeline.py",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 22,
+      "file": "22-incident-correlation.png",
+      "title": "Incident Correlation and Deduplication",
+      "source": "task8-incident-execute-report.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 23,
+      "file": "23-graceful-degradation.png",
+      "title": "Monitoring Outage Resilience",
+      "source": "task8-degraded-report.json and Task 8.3 verification",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 24,
+      "file": "24-systemd-scheduling.png",
+      "title": "Unattended Systemd Scheduling",
+      "source": "systemd/aiops-bot.service and systemd/aiops-bot.timer",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 25,
+      "file": "25-systemd-crash-recovery.png",
+      "title": "Systemd-Managed Crash Recovery",
+      "source": "task8-automated-recovery-report.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 26,
+      "file": "26-prometheus-alert-rule.png",
+      "title": "Prometheus Alert Rule Engineering",
+      "source": "challenge/prometheus/orders.rules.yml",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 27,
+      "file": "27-alertmanager-routing.png",
+      "title": "Alertmanager Notification Routing",
+      "source": "challenge/alertmanager/alertmanager.yml",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 28,
+      "file": "28-complete-test-suite.png",
+      "title": "Complete Automated Regression Suite",
+      "source": "final-laboratory-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 29,
+      "file": "29-event-driven-recovery.png",
+      "title": "Live Event-Driven Self-Healing",
+      "source": "Challenge C5 and final-laboratory-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    },
+    {
+      "number": 30,
+      "file": "30-live-cooldown-suppression.png",
+      "title": "Live Cooldown Suppression",
+      "source": "challenge-c6-summary.json",
+      "width": 1600,
+      "height": 900,
+      "author": "Tariq Hussain"
+    }
+  ]
+}

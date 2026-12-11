@@ -1,0 +1,14 @@
+groups:
+- name: nimbus-orders-alerts
+  rules:
+  - alert: OrdersHighErrorRate
+    expr: ((sum by (instance) (rate(http_requests_total{job="orders",endpoint="/api/orders",status=~"5.."}[1m]))
+      or sum by (instance) (rate(http_requests_total{job="orders",endpoint="/api/orders"}[1m]))
+      * 0) / sum by (instance) (rate(http_requests_total{job="orders",endpoint="/api/orders"}[1m])))
+      > 0.2
+    for: 30s
+    labels:
+      severity: page
+    annotations:
+      summary: High order service error rate
+      description: '{{ $labels.instance }} has exceeded the 20% error-rate threshold'

@@ -1,0 +1,14 @@
+[Unit]
+Description=NimbusRetail AIOps bot - one detection/remediation cycle
+After=docker.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ubuntu
+Group=docker
+WorkingDirectory=/home/ubuntu/aiops-bot
+ExecStart=/home/ubuntu/aiops-bot/.venv/bin/aiops-bot run --execute
+TimeoutStartSec=120
+NoNewPrivileges=true
+SyslogIdentifier=aiops-bot
